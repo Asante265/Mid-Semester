@@ -1,5 +1,4 @@
 let language = "chitumbuka";
-let greet;
 
 if (language === "chichewa"){
     console.log("Muli Bwanji");
